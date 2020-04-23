@@ -1,0 +1,1 @@
+- Editing out Stalin: https://mobile.twitter.com/shaunwalker7/status/1252963563674783744
