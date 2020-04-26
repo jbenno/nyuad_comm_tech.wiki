@@ -19,13 +19,26 @@ In an analysis paper, students will apply a lens of critical thinking to histori
 - Wu, Tim. The Master Switch: The Rise and Fall of Information Empires. Reprint edition. New York: Vintage, 2011.
 
 ## Schedule
+*Subject to modification and clarification*
 ### Part I: The story of writing
-#### 1. [Introduction]
-#### 2. 
+#### 1. [Introduction](https://github.com/jbenno/nyuad_comm_tech/wiki/01)
+#### 2. [Orality and literacy](https://github.com/jbenno/nyuad_comm_tech/wiki/02)
+#### 3. [Alphabet and books](https://github.com/jbenno/nyuad_comm_tech/wiki/03)
 
-### Part II: Electronic media
+### Part II: Media: Technology of communication
+#### 4. [What is technology?](https://github.com/jbenno/nyuad_comm_tech/wiki/04)
+#### 5. [Technological determinism](https://github.com/jbenno/nyuad_comm_tech/wiki/05)
+#### 6. [Printing and reproduction](https://github.com/jbenno/nyuad_comm_tech/wiki/06)
+#### 7. [Telephone, radio, cinema, television](https://github.com/jbenno/nyuad_comm_tech/wiki/07)
+
+### Part III: Interactive media
+#### 8. [Digital media and the internet](https://github.com/jbenno/nyuad_comm_tech/wiki/08)
+#### 9. [Social media and mobile](https://github.com/jbenno/nyuad_comm_tech/wiki/09)
+#### 10. [Art and communication technology](https://github.com/jbenno/nyuad_comm_tech/wiki/10)
 
 ### Part III: The future 
+#### 11. and 12. [Futurism and speculative design](https://github.com/jbenno/nyuad_comm_tech/wiki/11)
+#### 13. and 14. [Final project](https://github.com/jbenno/nyuad_comm_tech/wiki/14)
 
 
 
