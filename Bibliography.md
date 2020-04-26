@@ -1,0 +1,60 @@
+- Agamben, Giorgio. What Is an Apparatus?: And Other Essays. Meridian (Stanford, Calif.). Stanford, Calif.: Stanford University Press, 2009.
+- Alalawi, Nourh. “How Media Covered ‘Arab Spring’ Movement: Comparison between the American Fox News and the Middle Eastern Al Jazeera.” Journal of Mass Communication & Journalism 05 (January 1, 2015). https://doi.org/10.4172/2165-7912.1000281.
+- Anne. Friedberg. The Virtual Window: From Alberti to Microsoft. 1st MIT Press pbk. ed. Cambridge, Mass., Cambridge, Mass. %3B London, England: MIT Press, 2009. http://proxy.library.nyu.edu/login?url=http://hdl.handle.net/2027/heb.08244.0001.001.
+- Balla, Satish. “How WhatsApp Helped Turn a Village into a Mob.” BBC News, July 19, 2018, sec. India. https://www.bbc.com/news/world-asia-india-44856910.
+- Barlow, John Perry. “A Declaration of the Independence of Cyberspace.” Electronic Frontier Foundation, February 8, 1996. https://www.eff.org/cyberspace-independence.
+- Barthes, Roland. Camera Lucida: Reflections on Photography. Translated by Geoff Dyer. Pbk. ed. New York: Hill and Wang, 2010.
+- Baudrillard, Jean. Simulacra and Simulation. Body, in Theory. Ann Arbor: University of Michigan Press, 1994.
+- Benedetti, Paul, and Nancy DeHart. Forward through the Rearview Mirror: Reflections on and by Marshall McLuhan. 1st ed. Digital Communication. Cambridge, Mass.: MIT Press, 1997.
+- Benjamin, Walter. The Work of Art in the Age of Its Technological Reproducibility, and Other Writings on Media. Cambridge, Mass.: Belknap Press of Harvard University Press, 2008.
+- Berners-Lee, Tim, Robert Cailliau, Ari Loutononen, Henrik Frystyk Nielsen, and Arthur Secret. “The World Wide Web.” Communications of the ACM 37, no. 8 (August 1994): 76–82.
+- Blumtritt, Joerg. “TEX – Digital Typesetting – Slow Media.” Slow Media (blog), June 9, 2010. http://en.slow-media.net/tex.
+- Bosio, Diana. “How Al Jazeera Reported the Arab Spring: A Preliminary Comparative Analysis: Media Asia: Vol 40, No 4.” Media Asia 40, no. 4 (March 4, 2016): 333–43. https://doi.org/10.1080/01296612.2013.11689986.
+- boyd, danah. “Culture of Harassment.” Medium, November 22, 2016. https://points.datasociety.net/culture-of-harassment-1d999adbfac3.
+- ———. “Social Media: A Phenomenon to Be Analyzed.” Social Media + Society 1, no. 1 (April 1, 2015): 2056305115580148. https://doi.org/10.1177/2056305115580148.
+- Brewer, Kirstie. “How the Tech Industry Wrote Women out of History.” The Guardian, August 10, 2017, sec. Guardian Careers. https://www.theguardian.com/careers/2017/aug/10/how-the-tech-industry-wrote-women-out-of-history.
+- Briggs, Asa, and Peter Burke. A Social History of the Media: From Gutenberg to the Internet. 3rd ed. Cambridge, UK %3B Malden, MA: Polity, 2009.
+- Bush, Vannevar. “As We May Think.” The Atlantic, July 1, 1945. https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/.
+- Carlstrom, Gregg. “Al Jazeera Is At the Center of the Qatar Crisis - The Atlantic,” June 24, 2017. https://www.theatlantic.com/international/archive/2017/06/al-jazeera-qatar-saudi-arabia-muslim-brotherhood/531471/.
+- Cobb Kreisberg, Jenifer. “A Globe, Clothing Itself with a Brain | WIRED.” Wired 3, no. 6 (June 1995). https://www.wired.com/1995/06/teilhard/.
+- Collins, Keith. “Tech Is Overwhelmingly Male and Men Are Just Fine with That.” Quartz. Accessed January 6, 2020. https://qz.com/940660/tech-is-overwhelmingly-male-and-men-are-just-fine-with-that/.
+- D’Acci, Julie. Defining Women: Television and the Case of Cagney and Lacey. Chapel Hill: University of North Carolina Press, 1994. http://proxy.library.nyu.edu/login?url=https://heinonline.org/HOL/Page?handle=hein.peggy/dwtc0001.
+- Daniels, Peter T. “Writing in the World and Linguistics.” Annual Meeting of the Berkeley Linguistics Society 36, no. 1 (August 24, 2010): 61. https://doi.org/10.3765/bls.v36i1.3903.
+- Derrida, Jacques. The Post Card: From Socrates to Freud and Beyond. Chicago: University of Chicago Press, 1987.
+- Durbin, Paul T., ed. Philosophy of Technology. Dordrecht: Springer Netherlands, 1989. https://doi.org/10.1007/978-94-009-2303-4.
+- Evans, Claire Lisa. Broad Band: The Untold Story of the Women Who Made the Internet. New York, New York: Portfolio/Penguin, 2018.
+- Felt, Ulrike, Rayvon Fouché, Clark A. Miller, and Laurel Smith-Doerr, eds. The Handbook of Science and Technology Studies. Fourth edition. Cambridge, Massachusetts: The MIT Press, 2017. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=5052910.
+- Fernández, María. “Postcolonial Media Theory.” Art Journal 58, no. 3 (September 1, 1999): 58–73. https://doi.org/10.1080/00043249.1999.10791954.
+- Flusser, Vilém. Does Writing Have a Future? Electronic Mediations ; v. 33. Minneapolis: University of Minnesota Press, 2011. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=673647.
+- ———. Into the Universe of Technical Images. Electronic Mediations ; v. 32. Minneapolis: University of Minnesota Press, 2011. http://proxy.library.nyu.edu/login?url=https://www.jstor.org/stable/10.5749/j.cttttcq8.
+- ———. Towards a Philosophy of Photography. London: Reaktion, 2013.
+- Fuller, Matthew. Software Studies: A Lexicon. Leonardo (Series) (Cambridge, Mass.). Cambridge, Mass., Cambridge, Mass. %3B London: MIT Press, MIT, 2008. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=3338867.
+- Galison, Peter. “Ten Problems in History and Philosophy of Science.” Isis 99, no. 1 (2008): 111–24. https://doi.org/10.1086/587536.
+- Gitelman, Lisa. Always Already New: Media, History and the Data of Culture. Cambridge, Mass., Cambridge, Mass. %3B London: MIT Press, MIT, 2006. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=3338602.
+- Gleick, James. The Information: A History, a Theory, a Flood. 1st Vintage Books ed., 2012. New York: Vintage Books, 2012.
+- Guy Debord. Society of the Spectacle. London: Rebel Press, 200AD.
+- Haraway, Donna. “A Cyborg Manifesto: Science, Technology, and Socialist-Feminism in the Late Twentieth Century.” In Simians, Cyborgs and Women: The Reinvention of Nature. Routledge, 1991. https://sites.evergreen.edu/politicalshakespeares/wp-content/uploads/sites/226/2015/12/Haraway-Cyborg-Manifesto-2.pdf.
+- Hayles, Katherine. How We Became Posthuman: Virtual Bodies in Cybernetics, Literature, and Informatics. Chicago, Ill.: University of Chicago Press, 1999. http://proxy.library.nyu.edu/login?url=http://hdl.handle.net/2027/heb.05711.0001.001.
+- ———. My Mother Was a Computer: Digital Subjects and Literary Texts. Chicago: University of Chicago Press, 2005. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=530439.
+- Hershman-Leeson, Lynn. Lynn Hershman Leeson: Civic Radar. Edited by Peter Frankopan. Ostfildern: Hatje Cantz, 2016.
+- Kittler, Friedrich A. Gramophone, Film, Typewriter. Writing Science. Stanford, Calif.: Stanford University Press, 1999.
+- Kolhatkar, Sheelah. “The Tech Industry’s Gender-Discrimination Problem | The New Yorker,” November 13, 2017. https://www.newyorker.com/magazine/2017/11/20/the-tech-industrys-gender-discrimination-problem.
+- Lehrer-Stein, Janni. “Opinion | What It’s Like to Use Facebook When You’re Blind.” The New York Times, January 17, 2020, sec. Opinion. https://www.nytimes.com/2020/01/17/opinion/sunday/facebook-facial-recognition-accessibility.html.
+- McLuhan, Herbert Marshall. Counterblast. London: Rapp and Whiting, 1970. https://monoskop.org/images/d/dc/McLuhan_Marshall_1970_Counterblast.pdf.
+- Nakamura, Lisa. Digitizing Race: Visual Cultures of the Internet. Electronic Mediations ; v. 23. Minneapolis: University of Minnesota Press, 2008. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=334221.
+- Nelson, Theodore. “Project Xanadu®,” May 17, 2007. http://xanadu.com/.
+- Noble, Safiya Umoja. Algorithms of Oppression: How Search Engines Reinforce Racism. New York, UNITED STATES: New York University Press, 2018. http://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4834260.
+- Queerious Labs. “Queerious Labs - Manifesto.” Accessed January 6, 2020. https://queeriouslabs.com/manifesto/.
+- Renner, Nausicaa. “How Social Media Shapes Our Identity.” The New Yorker, August 8, 2019. https://www.newyorker.com/books/under-review/how-social-media-shapes-our-identity.
+- Robinson, Andrew. The Story of Writing. 1st paperback ed. New York: Thames and Hudson, 1999.
+- Scharff, Robert C., and Val Dusek. Philosophy of Technology: The Technological Condition : An Anthology. 2nd ed. Blackwell Philosophy Anthologies 33. Chichester, West Sussex %3B Malden, MA: Wiley Blackwell, 2014. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=1565910.
+- Schatzberg, Eric. Technology: Critical History of a Concept. Technology. University of Chicago Press. Accessed April 11, 2020. https://www.universitypressscholarship.com/view/10.7208/chicago/9780226584027.001.0001/upso-9780226583839.
+- Schwartz, Hillel. Culture of the Copy: Striking Likenesses, Unreasonable Facsimiles. Revised and Updated edition. New York: Zone Books, 2014. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=3339746.
+- Seib, Philip. “Why Some Arab Countries Want to Shutter Al Jazeera.” The Conversation. Accessed January 3, 2020. http://theconversation.com/why-some-arab-countries-want-to-shutter-al-jazeera-80600.
+- Smith, Merritt Roe, and Leo Marx. Does Technology Drive History?: The Dilemma of Technological Determinism. Cambridge, Mass.: MIT Press, 1994.
+- Sterling, Bruce. “The Dead Media Project.” Accessed February 16, 2020. http://www.deadmedia.org/.
+- Steyrl, Hito. “In Defense of the Poor Image.” e-flux Journal, November 2019. https://www.e-flux.com/journal/10/61362/in-defense-of-the-poor-image/.
+- Tufekci, Zeynep. Twitter and Tear Gas: The Power and Fragility of Networked Protest. New Haven, UNITED STATES: Yale University Press, 2017. http://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4849027.
+- Tushyan, Ruchika. “Why We Should Care That 4 out of 5 Software Developers in Seattle Are Male | Produced by Advertising Publications.” The Seattle Times, May 22, 2018. https://www.seattletimes.com/explore/careers/why-we-should-care-that-4-out-5-software-developers-in-seattle-are-male/.
+- Williams, Raymont. Television Technology and Cultural Form. Routledge Classics. London %3B New York: Routledge, 2003. http://proxy.library.nyu.edu/login?url=https://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=182593.
+- Wu, Tim. The Master Switch: The Rise and Fall of Information Empires. Reprint edition. New York: Vintage, 2011.
