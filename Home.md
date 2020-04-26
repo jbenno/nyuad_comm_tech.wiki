@@ -1,1 +1,31 @@
-nyuad_comm_tech
+# Communication and Technology
+### Fall 2020, IM-UH 1012
+### Joerg Blumtritt
+
+[Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_comm_tech/wiki/Additional-Information)
+
+From the very first alphabet to technology existing only as speculative design, this course will explore the development, reaction, and impact of some of humankind's most transformative innovations – its forms of communication. How have these inventions, such as writing, printing, the telegraph, television, radio, the internet and beyond, influenced human behavior throughout the course of history. How have humans shaped their development and direction? And what role do they play informing our lives both today and tomorrow?
+
+This course will focus on the role and application of communication technologies with a transnational cross-cultural lens. Beginning in ancient times and making our way to the present, we will analyze how, why, and to what effect innovations were adopted both geographically and culturally. Readings and discussion will cover history and historiography, the philosophy of technology, science and technology studies, media theory, and creative application. Weekly writing assignments will traverse a variety of media forms and contexts.
+
+In an analysis paper, students will apply a lens of critical thinking to historical accounts related to their own individual cultures and backgrounds. A final project will challenge students to speculate and produce a vision of their own transformative innovation in this area. 
+
+### Readings
+- Briggs, Asa, and Peter Burke. A Social History of the Media: From Gutenberg to the Internet. 3rd ed. Cambridge, UK/ Malden, MA: Polity, 2009.
+- Evans, Claire Lisa. Broad Band: The Untold Story of the Women Who Made the Internet. New York, New York: Portfolio/Penguin, 2018.
+- Gleick, James. The Information: A History, a Theory, a Flood. 1st Vintage Books ed., 2012. New York: Vintage Books, 2012.
+- Robinson, Andrew. The Story of Writing. 1st paperback ed. New York: Thames and Hudson, 1999.
+- Tufekci, Zeynep. Twitter and Tear Gas: The Power and Fragility of Networked Protest. New Haven, UNITED STATES: Yale University Press, 2017. http://ebookcentral.proquest.com/lib/nyulibrary-ebooks/detail.action?docID=4849027.
+- Wu, Tim. The Master Switch: The Rise and Fall of Information Empires. Reprint edition. New York: Vintage, 2011.
+
+## Schedule
+### Part I: The story of writing
+#### 1. [Introduction]
+#### 2. 
+
+### Part II: Electronic media
+
+### Part III: The future 
+
+
+
