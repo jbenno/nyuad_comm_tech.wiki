@@ -23,12 +23,12 @@ In an analysis paper, students will apply a lens of critical thinking to histori
 ### Part I: The story of writing
 #### 1. [Introduction](https://github.com/jbenno/nyuad_comm_tech/wiki/01)
 #### 2. [Orality and literacy](https://github.com/jbenno/nyuad_comm_tech/wiki/02)
-#### 3. [Alphabet and books](https://github.com/jbenno/nyuad_comm_tech/wiki/03)
+#### 3. [The Alphabet](https://github.com/jbenno/nyuad_comm_tech/wiki/03)
 
 ### Part II: Media: Technology of communication
-#### 4. [What is technology?](https://github.com/jbenno/nyuad_comm_tech/wiki/04)
-#### 5. [Technological determinism](https://github.com/jbenno/nyuad_comm_tech/wiki/05)
-#### 6. [Printing and reproduction](https://github.com/jbenno/nyuad_comm_tech/wiki/06)
+#### 4. [Books and Libraries](https://github.com/jbenno/nyuad_comm_tech/wiki/04)
+#### 5. [Printing and reproduction](https://github.com/jbenno/nyuad_comm_tech/wiki/05)
+#### 6. [Intermission: What is technology](https://github.com/jbenno/nyuad_comm_tech/wiki/06)
 #### 7. [Telephone, radio, cinema, television](https://github.com/jbenno/nyuad_comm_tech/wiki/07)
 
 ### Part III: Interactive media
