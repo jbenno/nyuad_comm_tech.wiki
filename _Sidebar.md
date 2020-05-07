@@ -1,5 +1,6 @@
 ## Course Info and Materials
-[Home](https://github.com/jbenno/nyuad_comm_tech/wiki)  
+[Homepage Summer 2020](https://github.com/jbenno/nyuad_comm_tech/wiki/Home-Summer-2020)  
+[Homepage Fall 2020](https://github.com/jbenno/nyuad_comm_tech/wiki/Home-Fall-2020)  
 [Additional Information](https://github.com/jbenno/nyuad_comm_tech/wiki/Additional-Information)  
 [Guidelines](https://github.com/jbenno/nyuad_comm_tech/wiki/Guidelines)  
 [Bibliography](https://github.com/jbenno/nyuad_comm_tech/wiki/Bibliography)  
