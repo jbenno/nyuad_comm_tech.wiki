@@ -1,15 +1,8 @@
-[Week by week schedule](https://github.com/jbenno/nyuad_comm_tech/wiki#schedule)
-
 #### Instructor: Joerg Blumtritt
 #### Course Number: IM-UH 3310
 
-This course is cross listed in the Core Curriculum, Arts, Design, and Technology, and for design minors.
-
+This course is cross listed in the Core Curriculum, Arts, Design, and Technology, and for design minors.  
 Credit Hours: 4  
-Time: Mondays and Wednesdays 16:05 - 17:20
-Classroom: C3-153  
-Office Hours: Tuesdays by appointment  
-Office: C3 163  
 
 ## Learning Outcomes
 - Think critically and work creatively toward innovations in communication technology, design, and computation.
@@ -20,12 +13,17 @@ Office: C3 163
 - Clearly communicate ideas and analysis in a verbal, visual, auditory, experiential, and written form.
 
 ## Assignments
-
 - Reading and watching the provided material is required each week in advance.
 - Assigned readings and videos will be discussed in class. Preparedness (i.e. having read/watched the assigned material), active participation, and therefore attendance to the classes will be graded.
+- The week by week assignments as well assigned talks and presentations can be found on NYU Classes, as well as in this spreadsheet: https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing
+- Please submit assignments via NYU Classes. Submissions can be just links to your blog, webpage or Google document. If you have to submit via email, please put [CommTech] in front of the email subject. 
 
 ### Group Lesson
-In groups of four, students will create and share a lesson related to a course theme or topic. Lessons are meant to augment the classroom experience by allowing each group to focus ona specific question of interest and then share their findings with the class. Each group will be assigned a week in which they will present. The lessons should take up the entire class session.Time should be allotted for class participation and, if applicable, any formal sharing of research.
+- There will be four or five student-lead lectures on an assigned topic.
+- Students prepare these as full length lectures, working together in groups of 3 to 5.
+- Each student is expected to work in at least one of these projects.
+- The lecture can be prerecorded.
+- Slides and other material has to be submitted and made available to the class.
 
 ### Analysis Paper
 In a 4-5 page paper (min 1200, max 1500 words) identify a specific communication technology that was developed or emerged in your hometown, city, or country of origin. Your paper must identify and argue for factors (i.e. social, cultural, technical, political, economic or others) that caused, related, and resulted from its emergence. Also, attempt to analyze its impact and significance within the world stage of communication technology.
@@ -33,18 +31,14 @@ In a 4-5 page paper (min 1200, max 1500 words) identify a specific communication
 ### Final Project - Speculative Design - The Future of Communication Technology.
 Develop a narrative around an existing or imagined use of communication technology in the form of a new product or service. Your narrative should be character driven. How does communication technology impact this character’s life? Their relations with other beings and the environment? How are politics affected? Social and cultural customs? Show the world this character exists in and how it is different from today. Demonstrate the interplay of technology and society. The narrative can be written, visual (i.e. graphic novel), video or sound.
 
-This project will be featured in the IM show at the end of the semester Dec 12 6-8pm and participation (install and breakdown) is a mandatory part of your final grade.
-
-### Weekly Responses
-Each week, in addition to assigned readings and multi-week projects, students will write a one page response. All weekly assignments must be submitted on time. For each day an assignment is late, it will result in half a letter grade point deducted.
-
-Note, ALL papers and projects must be turned in on time. For each day a paper or project is late, it will result in half a letter grade deducted from your individual paper or project grade.
+### Short Responses
+- Students will write a one page response.
+- All responses must be submitted on time before the next class.
 
 ## Grades and Rubrics
-
-10% Participation: Active contribution to the discussions, showing initiative, taking on tasks outside the assignments.
+10% Participation: Active contribution to the discussions, showing initiative, taking on tasks outside the assignments - this includes participation in forum discussions.
 30% Assignments: Preparedness (having actually read/watched the material), timely submission of assignments, quality of work (see rubrics), presenting in class.
-30% - Midterm project
+30% - Analysis paper
 30% - Final project
 
 ### Rubrics
@@ -61,18 +55,11 @@ Note, ALL papers and projects must be turned in on time. For each day a paper or
 - Excellent	Exceptional creativity, understanding and synthesis of the material (91-100%)
 
 ## Attendance and Participation
-
-- Attendance is mandatory. Unexcused absences or habitual lateness will negatively impact your grade for the class. Being late for more than 15 minutes with no excuse will count as an unexcused absence. Two unexcused absences will result in a decrease in your overall final grade (i.e. B+ to B). Three will result in an entire letter grade drop (i.e. from A to B). Four will result in two letter grade drops (i.e. from A to C). More than four unexcused absences will result in an F.
-- Engaging in the class discussion, offering feedback to peers, and being mentally present is a major part of the grade.
-- Presenting work and writing in class is required, giving talks on topics is expected. 
-
-### Social Media, Messaging, Notifications
-- Absolutely no use of social media or messaging services in class - neither on phone nor on laptop except when it is the explicit topic.
-- Notifications must be set to silence.
+- Engaging in the class discussion, offering feedback to peers, and being mentally present is a major part of the grade, no matter if in real time or in virtual discussions. 
+- Daily submission of responses and participation in group discussions in mandatory.
 
 ## My Availability and Office Hours
-
-If there are any questions, need for help or further instruction, please reach out to me. You may just tell me before or after class or sign up for office hours, usually on Wednesdays.
+Please reach out to me via email. I shall be happy to arrange an office hour.
 
 ## Accommodation
 Diversity and inclusion are important tenets of NYUAD and my own teaching philosophy. Please let me know if you have a disability I should be aware of or require special assistance. I am happy to make accommodations. 
@@ -80,4 +67,3 @@ Diversity and inclusion are important tenets of NYUAD and my own teaching philos
 ## Academic Integrity
 The mandatory policies and procedures relating to academic integrity can be found here:  
 https://www.nyu.edu/about/policies-guidelines-compliance/policies-and-guidelines/academic-integrity-for-students-at-nyu.html
-
