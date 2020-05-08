@@ -1,5 +1,5 @@
-#### Instructor: Joerg Blumtritt
-#### Course Number: IM-UH 3310
+**Instructor: Joerg Blumtritt**  
+**Course Number: IM-UH 3310**
 
 - This course is cross listed in the Core Curriculum, Arts, Design, and Technology, and for design minors.  
 - Credit Hours: 4  
@@ -15,7 +15,7 @@
 ## Assignments
 - Reading and watching the provided material is required each week in advance.
 - Assigned readings and videos will be discussed in class. Preparedness (i.e. having read/watched the assigned material), active participation, and therefore attendance to the classes will be graded.
-- The week by week assignments as well assigned talks and presentations can be found on NYU Classes, as well as in this spreadsheet: https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing
+- The readings, writing assignments, as well assigned talks and presentations can be found on NYU Classes, as well as in this spreadsheet: https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing
 - Please submit assignments via NYU Classes. Submissions can be just links to your blog, webpage or Google document. If you have to submit via email, please put [CommTech] in front of the email subject. 
 
 ### Group Lesson
@@ -36,34 +36,35 @@ Develop a narrative around an existing or imagined use of communication technolo
 - All responses must be submitted on time before the next class.
 
 ## Grades and Rubrics
+### Grades
 10% Participation: Active contribution to the discussions, showing initiative, taking on tasks outside the assignments - this includes participation in forum discussions.
 30% Assignments: Preparedness (having actually read/watched the material), timely submission of assignments, quality of work (see rubrics), presenting in class.
 30% - Analysis paper
 30% - Final project
 
 ### Rubrics
-
 20% Comprehension (understanding of the material, structure, argumentation)
 30% Criticism (assessing the form, intention, preliminary conditions of the assigned material; questioning the arguments), resp. technical complexity for programming assignments
 50% Creativity (Showing original thoughts and ideas; compelling form of presentation; creative use of various techniques with focus on interactive media; aesthetics of the experience)
 
 ### Assignments will be graded according to the following scale of 100%
-
 - Poor	Evinced poor absorption of material, or made no effort (0-70%)
 - Adequate	Accomplished enough to prove the student encountered the material (71-80%)
 - Good	Demonstrated strong effort incorporating and articulating concepts in a creative way (81-90%)
 - Excellent	Exceptional creativity, understanding and synthesis of the material (91-100%)
 
-## Attendance and Participation
+### Attendance and Participation
 - Engaging in the class discussion, offering feedback to peers, and being mentally present is a major part of the grade, no matter if in real time or in virtual discussions. 
 - Daily submission of responses and participation in group discussions in mandatory.
 
-## My Availability and Office Hours
+## Administrative Matters
+
+### Office hours
 Please reach out to me via email. I shall be happy to arrange an office hour.
 
-## Accommodation
+### Accommodation
 Diversity and inclusion are important tenets of NYUAD and my own teaching philosophy. Please let me know if you have a disability I should be aware of or require special assistance. I am happy to make accommodations. 
 
-## Academic Integrity
+### Academic Integrity
 The mandatory policies and procedures relating to academic integrity can be found here:  
 https://www.nyu.edu/about/policies-guidelines-compliance/policies-and-guidelines/academic-integrity-for-students-at-nyu.html
