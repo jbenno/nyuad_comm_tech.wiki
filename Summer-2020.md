@@ -10,6 +10,8 @@ This course will focus on the role and application of communication technologies
 
 In an analysis paper, students will apply a lens of critical thinking to historical accounts related to their own individual cultures and backgrounds. A final project will challenge students to speculate and produce a vision of their own transformative innovation in this area.
 
+**The lectures will be recorded and made available to students asynchronously. Student presentations and student lead lectures can also be submitted as recordings. For discussions and questions, we will use Zoom as well as the forum function in Classes so that everybody can participate independently from their connectivity and time zone.**
+
 ### Readings
 - Briggs, Asa, and Peter Burke. A Social History of the Media: From Gutenberg to the Internet. 3rd ed. Cambridge, UK/ Malden, MA: Polity, 2009.
 - Evans, Claire Lisa. Broad Band: The Untold Story of the Women Who Made the Internet. New York, New York: Portfolio/Penguin, 2018.
