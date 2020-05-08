@@ -1,8 +1,8 @@
 #### Instructor: Joerg Blumtritt
 #### Course Number: IM-UH 3310
 
-This course is cross listed in the Core Curriculum, Arts, Design, and Technology, and for design minors.  
-Credit Hours: 4  
+- This course is cross listed in the Core Curriculum, Arts, Design, and Technology, and for design minors.  
+- Credit Hours: 4  
 
 ## Learning Outcomes
 - Think critically and work creatively toward innovations in communication technology, design, and computation.
