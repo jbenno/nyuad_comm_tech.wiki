@@ -1,7 +1,6 @@
 ## Assignments
-- The week by week assignments as well assigned talks and presentations can be found in this spreadsheet: https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing
-- Please send me your writing or other materials via email. Links are fine, too.
-- It helps if you put [CommTech] in front of the email subject.
+- The week by week assignments as well assigned talks and presentations can be found on NYU Classes, as well as in this spreadsheet: https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing
+- Please submit assignments via NYU Classes. Submissions can be just links to your blog, webpage or Google document. If you have to submit via email, please put [CommTech] in front of the email subject. 
 
 ## Critical Work and Documentation
 ### Notes
@@ -18,14 +17,14 @@ The standard writing requirement for all core courses is to write papers of form
 - Usually 6000 to 9000 characters
 
 ### Writing informal pieces and responses
-- Usually shorter than an essay, c. 3000 to 5000 characters
+- Shorter than an essay, c. 3000 to 5000 characters
 - Pictures and figures are highly recommended
-- Post contain links to all related sources, all documentation uses citations according to the Chicago Manual of Style https://www.chicagomanualofstyle.org/tools_citationguide.html
+- Posts contain links to all related sources, all documentation uses citations according to the Chicago Manual of Style https://www.chicagomanualofstyle.org/tools_citationguide.html
 
 ### Other forms of expressions
-- This is an art class. Many assignments and the projects offer different ways of creative and artistic expression. The use of creativity is highly appreciated.
+- This is an art class. Assignments and the projects offer different ways of creative and artistic expression. The use of creativity is highly appreciated.
 - Any variety of expression might substitute an essay.
-- For any format, however, proper documentation on the thoughts and creative process is required. This might however be informal and brief.
+- For any format, however, proper documentation on the thoughts and creative process is required. This might be informal and brief.
 
 ## Interactive Media
 ### Code
@@ -33,7 +32,8 @@ The standard writing requirement for all core courses is to write papers of form
 - Code has to be commented
 
 ### Documentation
-- Documentation of the project in form of a pdf is mandatory. It can be more text-based or more slides-like, however it must explain the rational, design principles, and in particular refer to all sources used.
+- Documentation of the project is mandatory. It can be more text-based or more slides-like, however it must explain the rational, design principles, and in particular refer to all sources used.
+- Format can be pdf or any form of online document (like Google Doc)
 - The documentation should enable the installation and application of the project.
 
 ## Talks and presentations
@@ -41,3 +41,12 @@ The standard writing requirement for all core courses is to write papers of form
 - Followed by questions and discussion
 - Can use any form of presentation technique (any form of media)
 - Documentation and material is shared with the class afterwards
+
+## Student lead lectures
+- Students prepare full length lectures in groups of 3 to 5.
+- Each student is expected to work in at least one student lead lecture project.
+- The lecture can be prerecorded.
+- Slides and other material has to be submitted and made available to the class.
+
+## Submission of recorded presentations
+- Your video recordings can be made available via link on any common video platform, including Youtube, Vimeo, Zoom, or stream.nyu.edu
