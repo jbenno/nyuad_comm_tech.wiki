@@ -4,6 +4,12 @@
 - This course is cross listed in the Core Curriculum, Arts, Design, and Technology, and for design minors.  
 - Credit Hours: 4  
 
+## Table of Contents
+- [Learning Outcomes](#learning-outcomes)
+- [Assignments](#assignments)
+- [Grades and Rubrics](#grades-and-rubrics)
+- [Administrative Matters](#administrative-matters)
+
 ## Learning Outcomes
 - Think critically and work creatively toward innovations in communication technology, design, and computation.
 - Demonstrate an understanding of the historical significance of major technical inventions situated in the field of communications.
