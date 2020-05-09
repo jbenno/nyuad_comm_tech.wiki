@@ -7,6 +7,10 @@
 ## Table of Contents
 - [Learning Outcomes](#learning-outcomes)
 - [Assignments](#assignments)
+  * [Group Lesson](#group-lesson)
+  * [Analysis Paper](#analysis-paper)
+  * [Final Project - Speculative Design - The Future of Communication Technology.](#final-project---speculative-design---the-future-of-communication-technology)
+  * [Short Responses](#short-responses)
 - [Grades and Rubrics](#grades-and-rubrics)
 - [Administrative Matters](#administrative-matters)
 
