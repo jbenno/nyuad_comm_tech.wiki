@@ -1,6 +1,10 @@
 # Communication and Technology
-### IM-UH 1012
-### Joerg Blumtritt
+**Instructor: Joerg Blumtritt**  
+**Course Number: IM-UH 3310**  
+\
+**Dates**: 01/06/2020 to 25/05/2020  
+**Times**: Mon, Tue, Wed, Thu, 14:00 to 17:00 h GST  
+
 
 [Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_comm_tech/wiki/sAdditional-Information)
 
