@@ -1,5 +1,5 @@
 **Instructor: Joerg Blumtritt**  
-**Course Number: IM-UH 3310**
+**Course Number: IM-UH 3310**  
 \
 **Dates**: 01/06/2020 to 25/05/2020  
 **Times**: Mon, Tue, Wed, Thu, 14:00 to 17:00 h GST  
