@@ -43,6 +43,6 @@ In an analysis paper, students will apply a lens of critical thinking to histori
 #### 9. [Social media and mobile](https://github.com/jbenno/nyuad_comm_tech/wiki/s09)
 #### 10. [Art and communication technology](https://github.com/jbenno/nyuad_comm_tech/wiki/s10)
 
-### Part III: The future
+### Part IV: The future
 #### 11. and 12. [Futurism and speculative design](https://github.com/jbenno/nyuad_comm_tech/wiki/s11)
 #### 13. and 14. [Final project](https://github.com/jbenno/nyuad_comm_tech/wiki/s14)
