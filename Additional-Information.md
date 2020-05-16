@@ -26,7 +26,7 @@
 - Clearly communicate ideas and analysis in a verbal, visual, auditory, experiential, and written form.
 
 ## Assignments
-- Reading and watching the provided material is required each week in advance.
+- Reading and watching the provided material is required in advance for each class.
 - Assigned readings and videos will be discussed in class. Preparedness (i.e. having read/watched the assigned material), active participation, and therefore attendance to the classes will be graded.
 - The readings, writing assignments, as well assigned talks and presentations can be found on NYU Classes, as well as in this spreadsheet: https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing
 - Please submit assignments via NYU Classes. Submissions can be just links to your blog, webpage or Google document. If you have to submit via email, please put [CommTech] in front of the email subject. 
