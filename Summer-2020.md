@@ -35,7 +35,7 @@ In an analysis paper, students will apply a lens of critical thinking to histori
 ### Part II: Media: Technology of communication
 #### 4. [Books and libraries](https://github.com/jbenno/nyuad_comm_tech/wiki/s04)
 #### 5. [Printing and reproduction](https://github.com/jbenno/nyuad_comm_tech/wiki/s05)
-#### 6. [Intermission: What is technology](https://github.com/jbenno/nyuad_comm_tech/wiki/s06)
+#### 6. [Technology, Progress, and Determinism](https://github.com/jbenno/nyuad_comm_tech/wiki/s06)
 #### 7. [Telephone, radio, cinema, television](https://github.com/jbenno/nyuad_comm_tech/wiki/s07)
 
 ### Part III: Interactive media
