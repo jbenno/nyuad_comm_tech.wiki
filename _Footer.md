@@ -1,5 +1,5 @@
 ## Assignments
-[Weekly scheduled assignments and talks](https://docs.google.com/spreadsheets/d/1Bu35X0wV_cASv74YWs31mLPuC5KtvBMBXeJX49akmqU/edit?usp=sharing)
+[Weekly scheduled assignments and talks](https://docs.google.com/spreadsheets/d/13OjAsiim-y1hAbPip-w8DKb3Sh7o5t7NOYLtcTkQPGg/edit?usp=sharing)
 
 ***
 
