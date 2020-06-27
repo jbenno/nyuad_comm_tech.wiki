@@ -46,9 +46,8 @@ In an analysis paper, students will apply a lens of critical thinking to histori
 ### Part IV: The future
 #### 11. and 12. [Futurism and speculative design](https://github.com/jbenno/nyuad_comm_tech/wiki/11)
 #### 13. and 14. [Final project](https://github.com/jbenno/nyuad_comm_tech/wiki/14)
-
+\
+\
+\
 This class is offered twice in 2020. The information on the past class Summer 2020 can be found here:
-### [Summer 2020](https://github.com/jbenno/nyuad_comm_tech/wiki/Summer-2020)  
-\
-\
-\
+[Summer 2020](https://github.com/jbenno/nyuad_comm_tech/wiki/Summer-2020)  
