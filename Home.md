@@ -36,7 +36,7 @@ In an analysis paper, students will apply a lens of critical thinking to histori
 #### 4. [Books and libraries](https://github.com/jbenno/nyuad_comm_tech/wiki/04)
 #### 5. [Printing and reproduction](https://github.com/jbenno/nyuad_comm_tech/wiki/05)
 #### 6. [Technology, Progress, and Determinism](https://github.com/jbenno/nyuad_comm_tech/wiki/06)
-#### 7. [Telephone, radio, cinema, television](https://github.com/jbenno/nyuad_comm_tech/wiki/07)
+#### 7. [Telephone, radio, photography, cinema, and television](https://github.com/jbenno/nyuad_comm_tech/wiki/07)
 
 ### Part III: Interactive media
 #### 8. [Digital media and the internet](https://github.com/jbenno/nyuad_comm_tech/wiki/08)
