@@ -2,8 +2,8 @@
 **Instructor: Joerg Blumtritt**  
 **Course Number: IM-UH 1012**  
 \
-**Dates**: 01/06/2020 to 25/05/2020  
-**Times**: Mon, Tue, Wed, Thu, 14:00 to 17:00 h GST  
+**Dates**: 07/09/2020 to 09/12/2020  
+**Times**: Mon and Wed 16:05 to 17:20 h GST  
 
 
 [Additional information on assignments, grading, administrative matters](https://github.com/jbenno/nyuad_comm_tech/wiki/Additional-Information)
