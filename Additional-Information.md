@@ -18,7 +18,8 @@
 - [Administrative Matters](#administrative-matters)
 
 ## Learning Outcomes
-### Course learning outcomes (reference to programme learning outcomes in brackets (PLO)
+### Course learning outcomes
+(reference to programme learning outcomes in brackets (PLO)
 
 1. (PLO 4): Think critically and work creatively toward innovations in communication technology, design, and computation.
 2. (PLO 1): Demonstrate an understanding of the historical significance of major technical inventions situated in the field of communications.
